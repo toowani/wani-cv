@@ -974,3 +974,19 @@ body[data-fx="off"] .tour-lens { transition:none; }
 body[data-theme="light"] { letter-spacing: -0.01em; }
 #logo, .half-title, .landing-title, .section-title, .section-ghost, .egg-title, #game-msg h2, #jy-year, .trk-no, .trk-title { font-weight: 800; letter-spacing: -0.035em; }
 #logo { letter-spacing: -0.02em; }
+
+/* ---------- 휴대폰 첫 화면 정리(2026-12): 글자 겹침 제거 ---------- */
+@media (max-width: 720px) {
+  .landing-eyebrow { display:none; } /* 아래 신원 칩과 같은 내용이라 겹치는 윗줄은 숨김 */
+  .half-land .half-inner { max-width:78vw; }
+  .half-desc { line-height:1.5; }
+  .landing-title { transform:translateY(calc(-100% - 22px)); } /* 뜻풀이까지 수면 위로 */
+  .wani-note { line-height:1.6; }
+  .half-water { padding-bottom:calc(13vh + 52px); } /* ART_WANI가 신원 칩에 안 가리게 */
+  .landing-id { left:5vw; right:5vw; text-align:center; letter-spacing:1px; line-height:1.5; }
+  .landing-map-hint { left:0; right:0; text-align:center; }
+}
+@media (max-width: 720px) {
+  .links-row { gap:10px; }
+  .links-note { margin-top:28px; letter-spacing:0; line-height:1.8; }
+}
