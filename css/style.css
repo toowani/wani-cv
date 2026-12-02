@@ -7,12 +7,13 @@
 
 /* ---------- variables & mode accents ---------- */
 :root {
-  --bg: #0f0f0f;      /* 매트 다크 그레이 */
-  --fg: #e8e6df;      /* 미색 off-white */
-  --dim: #8f8d86;     /* 웜 그레이 */
-  --c1: #cfcdc6;      /* 뉴트럴: 라이트 */
-  --c2: #9a9890;      /* 뉴트럴: 미드 */
-  --c3: #6f6d66;      /* 뉴트럴: 다크 */
+  /* 다크(선택) — toowani.com 공통 다크 팔레트 */
+  --bg: #17171c;
+  --fg: #ececf0;
+  --dim: #7e7e87;
+  --c1: #d4d4d8;
+  --c2: #b0b0b8;
+  --c3: #7e7e87;
   /* 파스텔 팔레트 — 땅: 그린 / 물: 블루 */
   --land1: #aad59e;  --land2: #c9e5c4;  --land3: #def5dd;
   --water1: #b8cde6; --water2: #cee1f3; --water3: #dfe9f6;
@@ -970,7 +971,6 @@ body[data-theme="light"] .jy-card.water .jy-year { color:#4f6f9c; }
 body[data-fx="off"] .tour-lens { transition:none; }
 
 /* ---------- 2026-12 toss 톤 통일: 라이트 고정, 굵은 Pretendard 제목 ---------- */
-#btn-theme { display: none; }
 body[data-theme="light"] { letter-spacing: -0.01em; }
 #logo, .half-title, .landing-title, .section-title, .section-ghost, .egg-title, #game-msg h2, #jy-year, .trk-no, .trk-title { font-weight: 800; letter-spacing: -0.035em; }
 #logo { letter-spacing: -0.02em; }

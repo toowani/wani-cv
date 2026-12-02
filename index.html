@@ -35,10 +35,11 @@
 </script>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="css/style.css?v=20261203">
+<link rel="stylesheet" href="css/style.css?v=20261203b">
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[target=_blank],[download]"}}]},"eagerness":"moderate"}],"prefetch":[{"where":{"and":[{"href_matches":"https://*.toowani.com/*"},{"not":{"href_matches":"https://auth.toowani.com/*"}},{"not":{"href_matches":"/*"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body data-mode="none" data-fx="high" data-lang="ko">
+<script>/* 첫 그림 전에 테마 지정(toowani.com 공통 쿠키, 기본 라이트) */(function(){var t=(document.cookie.match(/(?:^|; )theme=(dark|light)/)||[])[1]||"light";document.documentElement.dataset.theme=t;if(t==="light")document.body.dataset.theme="light";var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==="dark"?"#17171c":"#ffffff";})();</script>
 <!-- 부팅 화면이 그려지기 전에 테마 적용 (기본 라이트) -->
 <script>if ((localStorage.getItem("wani-theme") || "light") === "light") document.body.dataset.theme = "light";</script>
 
@@ -234,6 +235,6 @@
 <script src="js/engine.js"></script>
 <script src="js/journey.js"></script>
 <script src="js/game.js"></script>
-<script src="js/main.js?v=20261203"></script>
+<script src="js/main.js?v=20261203b"></script>
 </body>
 </html>

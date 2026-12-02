@@ -13,7 +13,7 @@
   let fx = localStorage.getItem("wani-fx") ||
     (matchMedia("(prefers-reduced-motion: reduce)").matches ? "off" : "high");
   let mode = "none"; // "dev" | "artist"
-  let theme = "light"; // 2026-12 toowani.com toss 톤 통일: 라이트 고정
+  let theme = (document.cookie.match(/(?:^|; )theme=(dark|light)/) || [])[1] || "light"; // toowani.com 공통 쿠키, 기본 라이트
 
   body.dataset.lang = lang;
   body.dataset.fx = fx;
@@ -487,9 +487,18 @@
   $("#btn-fx").textContent = "FX:" + fx.toUpperCase();
 
   /* 라이트/다크 테마 토글 */
+  const syncThemeBtn = () => {
+    const b = $("#btn-theme"); if (!b) return;
+    b.textContent = theme === "dark" ? "☀️" : "🌙";
+    b.setAttribute("aria-label", theme === "dark" ? "라이트 모드 전환" : "다크 모드 전환");
+  };
+  syncThemeBtn();
   $("#btn-theme").addEventListener("click", () => {
     theme = theme === "dark" ? "light" : "dark";
-    localStorage.setItem("wani-theme", theme);
+    document.cookie = "theme=" + theme + "; Path=/; Max-Age=31536000; SameSite=Lax" + (/(^|\.)toowani\.com$/.test(location.hostname) ? "; Domain=.toowani.com" : "");
+    document.documentElement.dataset.theme = theme;
+    const tc = document.querySelector('meta[name="theme-color"]'); if (tc) tc.content = theme === "dark" ? "#17171c" : "#ffffff";
+    syncThemeBtn();
     if (theme === "light") body.dataset.theme = "light";
     else delete body.dataset.theme;
   });
