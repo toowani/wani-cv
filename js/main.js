@@ -13,7 +13,7 @@
   let fx = localStorage.getItem("wani-fx") ||
     (matchMedia("(prefers-reduced-motion: reduce)").matches ? "off" : "high");
   let mode = "none"; // "dev" | "artist"
-  let theme = localStorage.getItem("wani-theme") || "light";
+  let theme = "light"; // 2026-12 toowani.com toss 톤 통일: 라이트 고정
 
   body.dataset.lang = lang;
   body.dataset.fx = fx;

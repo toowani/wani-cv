@@ -49,22 +49,27 @@ body[data-mode="artist"] { --acc: var(--water1); }
 
 /* ---------- 라이트 테마 ---------- */
 body[data-theme="light"] {
-  --bg: #f2f0ea;
-  --fg: #191917;
-  --dim: #6d6b64;
-  --c1: #3a3a36; --c2: #5c5a54; --c3: #807e76;
-  /* 라이트 배경 대비 확보를 위해 파스텔 살짝 딥하게 */
-  --land1: #84b877;  --land2: #a9cf9d;  --land3: #cfe8c8;
-  --water1: #8fa9cf; --water2: #b3c8e4; --water3: #d3e2f3;
-  --hairline: rgba(0,0,0,.12);
-  --surface: rgba(242,240,234,.7);
-  --grid: rgba(0,0,0,.05);
-  --chip: rgba(0,0,0,.04);
-  --hover-bg: rgba(0,0,0,.03);
-  --stroke-soft: rgba(0,0,0,.08);
-  --stroke-strong: rgba(0,0,0,.3);
-  --glass-bg: rgba(255,255,255,.6);
-  --inner-hl: inset 0 1px 0 rgba(255,255,255,.7);
+  /* 2026-12: toowani.com 첫 화면의 toss 톤 — 흰 바탕 · 회색 위계(g900~g200) · 땅=초록/물=파랑은 toss 채도로 */
+  --bg: #ffffff;
+  --fg: #191f28;
+  --dim: #8b95a1;
+  --c1: #333d4b; --c2: #4e5968; --c3: #8b95a1;
+  --land1: #00b386;  --land2: #63d4b4;  --land3: #e5f8f2;
+  --water1: #3182f6; --water2: #90c2ff; --water3: #e8f3ff;
+  --hairline: #e5e8eb;
+  --surface: rgba(255,255,255,.9);
+  --grid: rgba(0,0,0,.025);
+  --chip: #f2f4f6;
+  --hover-bg: #f9fafb;
+  --stroke-soft: #f2f4f6;
+  --stroke-strong: #d1d6db;
+  --glass-bg: rgba(255,255,255,.9);
+  --glass-blur: saturate(180%) blur(12px);
+  --inner-hl: none;
+  --shadow-glass: 0 1px 3px rgba(0,0,0,.04), 0 8px 24px rgba(0,0,0,.06);
+  --disp: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+  --r-s: 8px;
+  --r-m: 14px;
 }
 
 /* ---------- base ---------- */
@@ -963,3 +968,9 @@ body[data-theme="light"] .jy-card.water .jy-year { color:#4f6f9c; }
   font-family:var(--mono); font-size:10px; letter-spacing:2px; color:var(--dim);
 }
 body[data-fx="off"] .tour-lens { transition:none; }
+
+/* ---------- 2026-12 toss 톤 통일: 라이트 고정, 굵은 Pretendard 제목 ---------- */
+#btn-theme { display: none; }
+body[data-theme="light"] { letter-spacing: -0.01em; }
+#logo, .half-title, .landing-title, .section-title, .section-ghost, .egg-title, #game-msg h2, #jy-year, .trk-no, .trk-title { font-weight: 800; letter-spacing: -0.035em; }
+#logo { letter-spacing: -0.02em; }
