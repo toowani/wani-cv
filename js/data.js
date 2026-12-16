@@ -69,7 +69,7 @@ const SITE_DATA = {
 
   /* ---------- 티커 문구 ---------- */
   ticker: {
-    dev:    "R&D_WANI :: GIST EECS :: AI ENGINEERING · LLM AGENTS :: IRR LAB @ GIST :: @toowani :: ",
+    dev:    "R&D_WANI :: GIST EECS :: AI ENGINEERING · LLM AGENTS :: @toowani :: ",
     artist: "ART_WANI :: HIPHOP BASS · HYPERPOP :: VORTEX CRACK — IN PROGRESS :: @toowani :: ",
     journey: "LIFE.MAP :: 2022 → NOW :: DEV × MUSIC :: @toowani :: ",
     none:   "WANI.SYS :: GIST EECS × ELECTRONIC MUSIC :: SELECT MODE :: @toowani :: ",
@@ -86,7 +86,7 @@ const SITE_DATA = {
         "$ cat interests.txt",
         "LLM 에이전트 · AI 엔지니어링 · 오디오 AI",
         "$ cat now.txt",
-        "GIST IRR Lab 학부연구생 (2026.09 –)",
+        "GIST IRR Lab 학부연구생 (2026.09 – 2026.12)",
         "$ cat stack.txt",
         "Python · PyTorch · TypeScript · Kotlin · GitHub Actions · Cloudflare Workers · Claude Code",
         "$ echo $HANDLE",
@@ -98,7 +98,7 @@ const SITE_DATA = {
         "$ cat interests.txt",
         "LLM agents · AI engineering · audio AI",
         "$ cat now.txt",
-        "Undergraduate research intern, IRR Lab @ GIST (Sep 2026 –)",
+        "Undergraduate research intern, IRR Lab @ GIST (Sep–Dec 2026)",
         "$ cat stack.txt",
         "Python · PyTorch · TypeScript · Kotlin · GitHub Actions · Cloudflare Workers · Claude Code",
         "$ echo $HANDLE",
@@ -156,7 +156,7 @@ const SITE_DATA = {
         type: "list",
         items: [
           {
-            year: { ko: "2026.09 – 현재", en: "2026.09 – present" },
+            year: "2026.09 – 12",
             title: { ko: "IRR Lab, GIST — 학부연구생", en: "IRR Lab, GIST — Undergraduate Research Intern" },
             sub: { ko: "지도교수: Kangil Kim", en: "Advisor: Prof. Kangil Kim" },
             desc: {
