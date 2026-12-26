@@ -133,6 +133,22 @@ const SITE_DATA = {
             link: { url: "https://github.com/hidudu0/owly", label: { ko: "GitHub", en: "GitHub" } },
           },
           {
+            year: "2026.12",
+            title: {
+              ko: "2026 성평등 AI 벤치마크 챌린지 챌린저상 (30팀 선발)",
+              en: "2026 Gender Equality AI Benchmark Challenge — Challenger Award (one of 30 teams)",
+            },
+            sub: {
+              ko: "성평등가족부 주최",
+              en: "Hosted by the Ministry of Gender Equality and Family, Republic of Korea",
+            },
+            desc: {
+              ko: "성평등 AI 안전성 벤치마크 기반 프롬프트 설계.",
+              en: "Prompt design for safer AI responses, based on a gender equality AI safety benchmark.",
+            },
+            tags: ["LLM", "AI Safety"],
+          },
+          {
             year: "2026.12.05",
             title: {
               ko: "2026 전남·광주 대학생 AI 활용 영상 콘텐츠 경진대회 최우수상 (2위)",
