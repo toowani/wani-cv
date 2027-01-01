@@ -87,6 +87,7 @@ const SITE_DATA = {
         "LLM 에이전트 · AI 엔지니어링 · 오디오 AI",
         "$ cat now.txt",
         "NAVER 동계 인턴 예정 (2027.01 – 2027.02)",
+        "카카오 AI 돛 창업 캠프 예정 (2027.01 – 2027.02)",
         "GIST IRR Lab 학부연구생 (2026.09 – 2026.12)",
         "$ cat stack.txt",
         "Python · PyTorch · TypeScript · Kotlin · GitHub Actions · Cloudflare Workers · Claude Code",
@@ -100,6 +101,7 @@ const SITE_DATA = {
         "LLM agents · AI engineering · audio AI",
         "$ cat now.txt",
         "Incoming winter intern, NAVER (Jan–Feb 2027)",
+        "kakao AI sail Startup Camp, upcoming (Jan–Feb 2027)",
         "Undergraduate research intern, IRR Lab @ GIST (Sep–Dec 2026)",
         "$ cat stack.txt",
         "Python · PyTorch · TypeScript · Kotlin · GitHub Actions · Cloudflare Workers · Claude Code",
@@ -364,6 +366,17 @@ const SITE_DATA = {
         ghost: "BUILD",
         type: "list",
         items: [
+          {
+            year: "2027.01 – 02",
+            title: { ko: "카카오 AI 돛 창업 캠프 (예정)", en: "kakao AI sail Startup Camp (upcoming)" },
+            sub: { ko: "4대 과기원과 함께하는 4주 AI 창업 캠프", en: "4-week AI startup camp with Korea's four science & technology institutes" },
+            desc: {
+              ko: "배정 주제(현대자동차): 움직이는 가게가 손님을 찾아간다면, 언제 어디로 가야 할까?",
+              en: "Assigned topic (Hyundai Motor): when and where should a mobile store go to meet its customers?",
+            },
+            tags: ["Startup Camp", "Mobility"],
+            link: { url: "https://kakaoaisail.org/camp", label: { ko: "캠프 소개", en: "About the camp" } },
+          },
           {
             year: "2023.05 – 2026",
             title: { ko: "CRAVE — 기술팀 대표", en: "CRAVE — Tech Lead" },
