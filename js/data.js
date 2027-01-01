@@ -378,8 +378,8 @@ const SITE_DATA = {
             link: { url: "https://kakaoaisail.org/camp", label: { ko: "캠프 소개", en: "About the camp" } },
           },
           {
-            year: "2023.05 – 2026",
-            title: { ko: "CRAVE — 기술팀 대표", en: "CRAVE — Tech Lead" },
+            year: { ko: "2023.03 – 현재", en: "2023.03 – present" },
+            title: { ko: "CRAVE — 팀원", en: "CRAVE — Team Member" },
             sub: { ko: "창업동아리", en: "Startup club" },
             desc: {
               ko: "공항 이용객을 위한 '캐리어 운반 전동 스쿠터'를 설계하고 MVP 제작. 비개발자를 위한 드래그 앤 드롭 '포트폴리오 웹페이지 커스텀 서비스'를 기획하고 개발 정기스터디를 운영.",
