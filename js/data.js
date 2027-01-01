@@ -496,7 +496,7 @@ const SITE_DATA = {
           },
           {
             year: "2026 – 2027",
-            title: { ko: "DB김준기문화재단 장학생", en: "DB Kim Jun Ki Cultural Foundation — Scholarship" },
+            title: { ko: "DB김준기문화재단 드림리더 장학생", en: "DB Kim Jun Ki Cultural Foundation — Dream Leader Scholarship" },
             sub: { ko: "4학기 · 총 1,400만 원", en: "4 semesters · ₩14,000,000 in total" },
           },
         ],
@@ -692,11 +692,11 @@ const SITE_DATA = {
           },
           {
             year: "2026.03 – 2027.02",
-            title: { ko: "DB드림리더 3기 × 대학내일 콘텐츠크루", en: "DB Dream Leader #3 × Univ Tomorrow Content Crew" },
-            sub: { ko: "DB김준기문화재단 장학생 · DREAMLABS 유튜브 콘텐츠 담당", en: "DB Kim Jun-ki Foundation scholar · DREAMLABS YouTube content" },
+            title: { ko: "드림리더 3기 × 대학내일 콘텐츠크루", en: "Dream Leader #3 × Univ Tomorrow Content Crew" },
+            sub: { ko: "DB김준기문화재단 장학생 · DREAMLABS 유튜브 콘텐츠 담당", en: "DB Kim Jun Ki Cultural Foundation scholar · DREAMLABS YouTube content" },
             desc: {
-              ko: "DB김준기문화재단 'DB드림리더 3기' 장학생으로 팀 '오메전라조잉'에서 유튜브 콘텐츠를 담당. 노년과 아동 세대 간 편견·거리감 해소를 미션으로, 지역아동센터·노인복지회관에서 3단계 기획 봉사(세대 이해 봉사 → 합동 화분심기·요리 활동 → 운동회형 세대 만남의 장)를 진행하고, 활동과 장학재단을 알리는 유튜브 콘텐츠를 대학내일과 함께 제작.",
-              en: "DB Kim Jun-ki Foundation 'Dream Leader #3' scholar, running YouTube content for team 'Ome-Jeollajoing'. Mission: bridging the gap between seniors and children — a 3-phase service program (understanding both generations → joint gardening & cooking → a sports-day style intergenerational meetup) at local children's centers and a senior welfare center, plus YouTube content about it all, produced with Univ Tomorrow.",
+              ko: "DB김준기문화재단 '드림리더 3기' 장학생으로 팀 '오메전라조잉'에서 유튜브 콘텐츠를 담당. 노년과 아동 세대 간 편견·거리감 해소를 미션으로, 지역아동센터·노인복지회관에서 3단계 기획 봉사(세대 이해 봉사 → 합동 화분심기·요리 활동 → 운동회형 세대 만남의 장)를 진행하고, 활동과 장학재단을 알리는 유튜브 콘텐츠를 대학내일과 함께 제작.",
+              en: "DB Kim Jun Ki Cultural Foundation 'Dream Leader #3' scholar, running YouTube content for team 'Ome-Jeollajoing'. Mission: bridging the gap between seniors and children — a 3-phase service program (understanding both generations → joint gardening & cooking → a sports-day style intergenerational meetup) at local children's centers and a senior welfare center, plus YouTube content about it all, produced with Univ Tomorrow.",
             },
             tags: ["YouTube", "Scholarship", "DREAMLABS"],
           },
