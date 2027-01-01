@@ -112,97 +112,6 @@ const SITE_DATA = {
 
     sections: [
       {
-        id: "awards",
-        title: { ko: "수상", en: "AWARDS" },
-        ghost: "AWARD",
-        type: "list",
-        items: [
-          {
-            year: "2026.12.18 – 19",
-            title: {
-              ko: "서울 야간경제 활성화 해커톤 장려상 (공동 4위)",
-              en: "2026 Seoul Night-Economy Hackathon — Encouragement Award (tied 4th of 592 teams)",
-            },
-            sub: {
-              ko: "CRAVE 팀(2인) · 전체 592팀 참가 · 서울특별시 주최, 서울경제진흥원·서울창업허브 주관",
-              en: "Team CRAVE (2 members) · Hosted by the Seoul Metropolitan Government; organized by the Seoul Business Agency & Seoul Startup Hub",
-            },
-            desc: {
-              ko: "올리(Owly) — 막차 끊긴 0~4시, 같은 방향 귀가객을 승합차에 모아 집 근처까지 데려다주는 심야 합승 서비스.",
-              en: "Owly — a late-night ride-sharing service (midnight–4 a.m.) that groups people heading the same way into a van and drops them near home.",
-            },
-            tags: ["Hackathon", "Mobility"],
-            link: { url: "https://github.com/hidudu0/owly", label: { ko: "GitHub", en: "GitHub" } },
-          },
-          {
-            year: "2026.12",
-            title: {
-              ko: "2026 성평등 AI 벤치마크 챌린지 챌린저상 (30팀 선발)",
-              en: "2026 Gender Equality AI Benchmark Challenge — Challenger Award (one of 30 teams)",
-            },
-            sub: {
-              ko: "성평등가족부 주최",
-              en: "Hosted by the Ministry of Gender Equality and Family, Republic of Korea",
-            },
-            desc: {
-              ko: "성평등 AI 안전성 벤치마크 기반 프롬프트 설계.",
-              en: "Prompt design for safer AI responses, based on a gender equality AI safety benchmark.",
-            },
-            tags: ["LLM", "AI Safety"],
-          },
-          {
-            year: "2026.12.05",
-            title: {
-              ko: "2026 전남·광주 대학생 AI 활용 영상 콘텐츠 경진대회 최우수상 (2위)",
-              en: "2026 Jeonnam-Gwangju University AI Video Content Competition — Top Excellence Award (2nd place)",
-            },
-            sub: {
-              ko: "전남대학교 교육혁신본부 AI융합교육센터",
-              en: "Chonnam National University, Center for AI Convergence Education",
-            },
-            desc: {
-              ko: "모아(MOA): 공지를, 나의 할 일로 — 캠퍼스 공지를 할 일로 바꿔 주는 서비스를 소개한 영상.",
-              en: "MOA — a video introducing a service that turns campus notices into personal to-dos.",
-            },
-            tags: ["AI Video"],
-          },
-          {
-            year: "2026.11.21",
-            title: {
-              ko: "2026 서울AI디지털배움터 청년 AI 해커톤 우수상 (3위)",
-              en: "2026 Seoul AI Youth Hackathon — Excellence Award (3rd place)",
-            },
-            sub: {
-              ko: "'여기서' 팀(6인) · 프롬프트·LLM 엔지니어링 담당 · 서울특별시·서울AI재단 주최",
-              en: "Team 'Yeogiseo' (6 members) · Prompt & LLM engineering · Hosted by the Seoul Metropolitan Government & Seoul AI Foundation",
-            },
-            desc: {
-              ko: "역이에요!(Here Station) — 지하철 역사 안에서 GPS 없이 AR 화살표와 음성으로 길을 안내하는 모바일 앱.",
-              en: "Here Station — a mobile app that guides people through subway stations with AR arrows and voice, without GPS.",
-            },
-            tags: ["AI", "LLM", "AR", "Hackathon"],
-            link: { url: "https://github.com/dwjustin/here-station-v3", label: { ko: "GitHub", en: "GitHub" } },
-          },
-          {
-            year: "2026.11.05 – 07",
-            title: {
-              ko: "2026 아트코리아랩 예술 해커톤 「휴먼 인 더 루프」 우수상 (2위)",
-              en: "2026 Arts Korea Lab Art Hackathon “Human in the Loop” — Excellence Award (2nd place)",
-            },
-            sub: {
-              ko: "AI의 답에 인간의 질문을 더하기 · 문화체육관광부 주최, 예술경영지원센터·아트코리아랩 주관 · 상금 50만 원",
-              en: "Adding human questions to AI's answers · Hosted by the Ministry of Culture, Sports and Tourism; organized by KAMS & Arts Korea Lab · ₩500,000 prize",
-            },
-            desc: {
-              ko: "Card Stack — 3D 검색 웹아트.",
-              en: "Card Stack — 3D search web art.",
-            },
-            tags: ["AI", "Art", "Hackathon"],
-            link: { url: "https://github.com/toowani/art-hackathon", label: { ko: "GitHub", en: "GitHub" } },
-          },
-        ],
-      },
-      {
         id: "experience",
         title: { ko: "경력", en: "EXPERIENCE" },
         ghost: "WORK",
@@ -217,6 +126,11 @@ const SITE_DATA = {
               en: "Assigned project: building an AI coding harness and AI-based short-form video creation tools.",
             },
             tags: ["AI Coding Harness", "Short-form"],
+          },
+          {
+            year: "2022 – 2023",
+            title: { ko: "GIST 도서관 — 국가근로장학생", en: "GIST Library — Student Assistant (National Work-Study)" },
+            desc: { ko: "서가 정리.", en: "Shelved and organized library books." },
           },
         ],
       },
@@ -488,6 +402,102 @@ const SITE_DATA = {
               en: "3D fabrication for overlooked users — a hands-free shoehorn for people with limited mobility, and a tactile extratropical-cyclone model for visually impaired students.",
             },
             tags: ["3D Printing", "Accessibility"],
+          },
+        ],
+      },
+      {
+        id: "awards",
+        title: { ko: "수상 & 장학", en: "HONORS & AWARDS" },
+        ghost: "AWARD",
+        type: "list",
+        items: [
+          {
+            year: "2026.12.18 – 19",
+            title: {
+              ko: "서울 야간경제 활성화 해커톤 장려상 (공동 4위)",
+              en: "2026 Seoul Night-Economy Hackathon — Encouragement Award (tied 4th of 592 teams)",
+            },
+            sub: {
+              ko: "CRAVE 팀(2인) · 전체 592팀 참가 · 서울특별시 주최, 서울경제진흥원·서울창업허브 주관",
+              en: "Team CRAVE (2 members) · Hosted by the Seoul Metropolitan Government; organized by the Seoul Business Agency & Seoul Startup Hub",
+            },
+            desc: {
+              ko: "올리(Owly) — 막차 끊긴 0~4시, 같은 방향 귀가객을 승합차에 모아 집 근처까지 데려다주는 심야 합승 서비스.",
+              en: "Owly — a late-night ride-sharing service (midnight–4 a.m.) that groups people heading the same way into a van and drops them near home.",
+            },
+            tags: ["Hackathon", "Mobility"],
+            link: { url: "https://github.com/hidudu0/owly", label: { ko: "GitHub", en: "GitHub" } },
+          },
+          {
+            year: "2026.12",
+            title: {
+              ko: "2026 성평등 AI 벤치마크 챌린지 챌린저상 (30팀 선발)",
+              en: "2026 Gender Equality AI Benchmark Challenge — Challenger Award (one of 30 teams)",
+            },
+            sub: {
+              ko: "성평등가족부 주최",
+              en: "Hosted by the Ministry of Gender Equality and Family, Republic of Korea",
+            },
+            desc: {
+              ko: "성평등 AI 안전성 벤치마크 기반 프롬프트 설계.",
+              en: "Prompt design for safer AI responses, based on a gender equality AI safety benchmark.",
+            },
+            tags: ["LLM", "AI Safety"],
+          },
+          {
+            year: "2026.12.05",
+            title: {
+              ko: "2026 전남·광주 대학생 AI 활용 영상 콘텐츠 경진대회 최우수상 (2위)",
+              en: "2026 Jeonnam-Gwangju University AI Video Content Competition — Top Excellence Award (2nd place)",
+            },
+            sub: {
+              ko: "전남대학교 교육혁신본부 AI융합교육센터",
+              en: "Chonnam National University, Center for AI Convergence Education",
+            },
+            desc: {
+              ko: "모아(MOA): 공지를, 나의 할 일로 — 캠퍼스 공지를 할 일로 바꿔 주는 서비스를 소개한 영상.",
+              en: "MOA — a video introducing a service that turns campus notices into personal to-dos.",
+            },
+            tags: ["AI Video"],
+          },
+          {
+            year: "2026.11.21",
+            title: {
+              ko: "2026 서울AI디지털배움터 청년 AI 해커톤 우수상 (3위)",
+              en: "2026 Seoul AI Youth Hackathon — Excellence Award (3rd place)",
+            },
+            sub: {
+              ko: "'여기서' 팀(6인) · 프롬프트·LLM 엔지니어링 담당 · 서울특별시·서울AI재단 주최",
+              en: "Team 'Yeogiseo' (6 members) · Prompt & LLM engineering · Hosted by the Seoul Metropolitan Government & Seoul AI Foundation",
+            },
+            desc: {
+              ko: "역이에요!(Here Station) — 지하철 역사 안에서 GPS 없이 AR 화살표와 음성으로 길을 안내하는 모바일 앱.",
+              en: "Here Station — a mobile app that guides people through subway stations with AR arrows and voice, without GPS.",
+            },
+            tags: ["AI", "LLM", "AR", "Hackathon"],
+            link: { url: "https://github.com/dwjustin/here-station-v3", label: { ko: "GitHub", en: "GitHub" } },
+          },
+          {
+            year: "2026.11.05 – 07",
+            title: {
+              ko: "2026 아트코리아랩 예술 해커톤 「휴먼 인 더 루프」 우수상 (2위)",
+              en: "2026 Arts Korea Lab Art Hackathon “Human in the Loop” — Excellence Award (2nd place)",
+            },
+            sub: {
+              ko: "AI의 답에 인간의 질문을 더하기 · 문화체육관광부 주최, 예술경영지원센터·아트코리아랩 주관 · 상금 50만 원",
+              en: "Adding human questions to AI's answers · Hosted by the Ministry of Culture, Sports and Tourism; organized by KAMS & Arts Korea Lab · ₩500,000 prize",
+            },
+            desc: {
+              ko: "Card Stack — 3D 검색 웹아트.",
+              en: "Card Stack — 3D search web art.",
+            },
+            tags: ["AI", "Art", "Hackathon"],
+            link: { url: "https://github.com/toowani/art-hackathon", label: { ko: "GitHub", en: "GitHub" } },
+          },
+          {
+            year: "2026 – 2027",
+            title: { ko: "DB김준기문화재단 장학생", en: "DB Kim Jun Ki Cultural Foundation — Scholarship" },
+            sub: { ko: "4학기 · 총 1,400만 원", en: "4 semesters · ₩14,000,000 in total" },
           },
         ],
       },
