@@ -326,7 +326,7 @@ const SITE_DATA = {
           },
           {
             year: "3-2",
-            title: { ko: "2026 · 가을학기 (수강 중)", en: "2026 · Fall (in progress)" },
+            title: { ko: "2026 · 가을학기", en: "2026 · Fall" },
             desc: { ko: "컴퓨터 구조 · 컴퓨터 네트워크", en: "Computer Architecture · Computer Networking" },
           },
         ],
